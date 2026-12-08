@@ -22,7 +22,7 @@ def parse_single_vacancy(item):
         if job_response.status_code == 200:
             job_soup = BeautifulSoup(job_response.text, "html.parser")
 
-            # Находим плашки навыков по классу label-skill (как на твоем скриншоте)
+            
             skill_items = job_soup.find_all("li", class_=re.compile(r'label-skill|label'))
             skills = [item.text.strip() for item in skill_items if item.text.strip()]
 
