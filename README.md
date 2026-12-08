@@ -11,6 +11,7 @@ A console utility in Python for scraping job listings from Work.ua, extracting s
 ## Setup
 1. Install packages:
    pip install curl_cffi beautifulsoup4 psycopg2-binary matplotlib
-2. Create database `Vacancies` and table `vacancies` in PostgreSQL, and set your password in `DB_CONFIG` inside `findvacancy.py`.
-3. Run on Windows:
+2. Create database `Vacancies` and table `vacancies` in PostgreSQL.
+3. Replace `"your_password"` with your PostgreSQL password in `DB_CONFIG` inside `findvacancy.py`.
+4. Run on Windows:
    python findvacancy.py
